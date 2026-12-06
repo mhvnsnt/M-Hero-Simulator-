@@ -7,7 +7,7 @@ permissions:
   pull-requests: read
 jobs:
   guard:
-    runs-on: ubuntu-latest
+    runs-on: [self-hosted, m-hero-simulator]
     steps:
       - uses: actions/checkout@v4
         with:
